@@ -1,7 +1,7 @@
 <img width="555" height="36" alt="image" src="https://github.com/user-attachments/assets/65126106-a3c0-489a-b301-f47475274977" />
 
 
-system
+autistic, system
 
 gay male
 
@@ -10,6 +10,22 @@ no pronouns/it if we dont know eachother please
 usually at the bakery or campsite or other random fandom spaces
 
 c+h freely unless name says otherwise
+
+special interest is music
+
+<img width="555" height="36" alt="image" src="https://github.com/user-attachments/assets/65126106-a3c0-489a-b301-f47475274977" />
+
+dni:
+
+fans of gd creators
+
+fans of saori sato (unless if we were friends beforehand)
+
+radqueers
+
+pro-c paraphiles
+
+ex friends
 
 <img width="555" height="36" alt="image" src="https://github.com/user-attachments/assets/65126106-a3c0-489a-b301-f47475274977" />
 
