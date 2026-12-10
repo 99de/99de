@@ -1,5 +1,5 @@
 <img width="555" height="36" alt="image" src="https://github.com/user-attachments/assets/65126106-a3c0-489a-b301-f47475274977" />
-
+<bold>about me</bold>
 
 autistic, system
 
