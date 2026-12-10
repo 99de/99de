@@ -1,6 +1,6 @@
 <img src="./0f427ef9.gif" alt="cross" width="210"><img src="./0f427ef9.gif" alt="cross" width="210"> 
 
-<bold>about me</bold>
+<bold>about me</bold> <img src="./05dd9d4c.gif" alt="cross" width="20">
 
 autistic, system
 
