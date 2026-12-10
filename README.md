@@ -15,7 +15,7 @@ special interest is music
 
 <img width="555" height="36" alt="image" src="https://github.com/user-attachments/assets/65126106-a3c0-489a-b301-f47475274977" />
 
-dni:
+<img src="./3dfc10c9.gif" alt="cross" width="20"> dni:
 
 fans of gd creators
 
