@@ -8,7 +8,7 @@ gay male
 
 no pronouns/it if we dont know eachother please
 
-usually at the bakery or campsite or other random fandom spaces
+usually at the bakery or campsite or random fandom spaces
 
 c+h freely unless name says otherwise
 
