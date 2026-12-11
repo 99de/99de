@@ -26,7 +26,7 @@ fans of saori sato (unless if we were friends beforehand)
 
 radqueers
 
->pro-c paraphiles
+pro-c paraphiles
 
 ex friends
 
