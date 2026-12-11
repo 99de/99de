@@ -1,10 +1,10 @@
-<center><img src="./b5f581e9.gif" alt="cross" width="555" height= "555"></center>
+<p align="center"><img src="./b5f581e9.gif" alt="cross" width="555" height= "555"></p>
 
-<center><bold>about me</bold> <img src="./05dd9d4c.gif" alt="cross" width="20"></center>
+<p align="center">about me <img src="./05dd9d4c.gif" alt="cross" width="20"></p>
 
-<center>autistic, system</center>
+<p align="center">autistic, system</p>
 
-gay male 
+<p align="center">gay male [hiii](https://jwn.neocities.org)</p>
 
 no pronouns/it if we dont know eachother please
 
