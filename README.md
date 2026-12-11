@@ -1,8 +1,8 @@
-<img src="./b5f581e9.gif" alt="cross" width="555" height= "555">
+<center><img src="./b5f581e9.gif" alt="cross" width="555" height= "555"></center>
 
-<bold>about me</bold> <img src="./05dd9d4c.gif" alt="cross" width="20">
+<center><bold>about me</bold> <img src="./05dd9d4c.gif" alt="cross" width="20"></center>
 
-autistic, system
+<center>autistic, system</center>
 
 gay male 
 
