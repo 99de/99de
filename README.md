@@ -34,5 +34,3 @@ ex friends
 
 
 <img src="./eggshot2.gif" alt="cross" width="500">
-
-<img src="./idate-okegom.gif" alt="cross" width="100">
