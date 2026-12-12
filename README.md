@@ -2,7 +2,9 @@
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31y62rluwopbpdn4lcjlyyxtunf4&cover_image=true&theme=spotify-embed&show_offline=false&background_color=e9b8fe&interchange=false&profanity=false&hide_remaster=false&mode=light&bar_color=fff3c4&bar_color_cover=false">
   </a>
+  made this specifically for ponytown
 <img src="./b5f581e9.gif" alt="cross" width="555" height= "555"></p>
+
 about me <img src="./05dd9d4c.gif" alt="cross" width="20"></p>
 
 autistic, system</p>
