@@ -8,7 +8,6 @@
 
 <details>
 <summary>about me <img src="./05dd9d4c.gif" alt="cross" width="20"></p></summary>
-
 autistic, system</p>
 
 gay male, taken
