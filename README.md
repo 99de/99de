@@ -6,7 +6,8 @@
   made this specifically for ponytown
 <img src="./b5f581e9.gif" alt="cross" width="555" height= "555"></p>
 
-about me <img src="./05dd9d4c.gif" alt="cross" width="20"></p>
+<details>
+<summary>about me <img src="./05dd9d4c.gif" alt="cross" width="20"></p></summary>
 
 autistic, system</p>
 
@@ -22,9 +23,12 @@ c+h freely unless name says otherwise
 
 special interest is music, feel free to ask me about it :)
 
+</details>
+
 <img src="./b5f581e9.gif" alt="cross" width="555" height= "555">
 
-<img src="./3dfc10c9.gif" alt="cross" width="20"> dni
+<details>
+<summary><img src="./3dfc10c9.gif" alt="cross" width="20"> dni</summary>
 
 fans of gd creators
 
@@ -35,6 +39,8 @@ radqueers
 pro-c paraphiles
 
 ex friends
+
+</details>
 
 <img src="./b5f581e9.gif" alt="cross" width="555" height= "555">
 
