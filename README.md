@@ -16,7 +16,7 @@ gay male, taken
 
 no pronouns/it if we dont know eachother please
 
-usually at the bakery or docks
+usually at the bakery, docks, or spawn
 
 c+h freely unless name says otherwise
 
