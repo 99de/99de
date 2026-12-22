@@ -20,17 +20,7 @@ special interest is music, feel free to ask me about it :)
 </details>
 
 <details>
-<summary><img src="./3dfc10c9.gif"alt="cross" width="20"> dni</summary>
-
-fans of gd creators
-
-fans of saori sato (unless if we were friends beforehand)
-
-radqueers
-
-pro-c paraphiles
-
-ex friends
+<summary> dni <img src="./3dfc10c9.gif"alt="cross" width="20">   </summary>
 
 </details>
 
