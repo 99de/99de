@@ -4,7 +4,7 @@
 <img src="./3cc54246.png" alt="clover" width="333" height= "333"></p>
 
 <details>
-<summary>about me <img src="./05dd9d4c.gif" alt="cross" width="20"></p></summary>
+<summary>about me <img src="./ea0ac1ef.gif" alt="cross" width="20"></p></summary>
 autistic, system</p>
 
 gay male, taken (my bf doesnt play pt lol)
@@ -20,11 +20,11 @@ special interest is music, feel free to ask me about it :)
 </details>
 
 <details>
-<summary> dni <img src="./3dfc10c9.gif"alt="cross" width="20">   </summary>
+<summary> dni <img src="./ea0ac1ef.gif"alt="cross" width="20">   </summary>
 
 </details>
 
 <img src="./3cc54246.png" alt="clover" width="333" height= "333"></p>
 
 
-<img src="./eggshot2.gif" alt="cross" width="500">
+<img src="./wandersong-wandersong-hug.gif" alt="cross" width="500">
