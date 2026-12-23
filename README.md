@@ -1,29 +1,28 @@
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31y62rluwopbpdn4lcjlyyxtunf4&cover_image=true&theme=novatorem&show_offline=false&background_color=371add&interchange=false&profanity=false&hide_remaster=false&bar_color=3088cf&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
   </a>
+
+  <div align="center">
+
 # $\color{#aecc7c}{\textsf{ 𝄢.⋆♱ }}$
 
 <img src="./3cc54246.png" alt="clover" width="333" height= "333"></p>
 
+<sub>
+
 <details>
-<summary>about me <img src="./ea0ac1ef.gif" alt="cross" width="20"></p></summary>
-autistic, system</p>
+<summary><code>aboutme</code> </summary>
 
-gay male, taken (my bf doesnt play pt lol)
 
-no pronouns/it if we dont know eachother please
 
-usually at the bakery, docks, or spawn
-
-c+h freely unless name says otherwise
-
-special interest is music, feel free to ask me about it :)
 
 </details>
 
 <details>
-<summary> dni <img src="./ea0ac1ef.gif"alt="cross" width="20">   </summary>
+<summary><code>dni <img src="./ea0ac1ef.gif"alt="cross" width="20"></code>code></summary>
 
 </details>
+
+</sub>
 
 <img src="./3cc54246.png" alt="clover" width="333" height= "333"></p>
 
