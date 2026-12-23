@@ -1,4 +1,4 @@
-  <a href="https://github.com/kittinan/spotify-github-profile">    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31y62rluwopbpdn4lcjlyyxtunf4&cover_image=true&theme=spotify-embed&show_offline=false&background_color=e9b8fe&interchange=false&profanity=false&hide_remaster=false&mode=light&bar_color=fff3c4&bar_color_cover=false">    
+[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31y62rluwopbpdn4lcjlyyxtunf4&cover_image=true&theme=novatorem&show_offline=false&background_color=371add&interchange=false&profanity=false&hide_remaster=false&bar_color=3088cf&bar_color_cover=true)](https://github.com/kittinan/spotify-github-profile)
   </a>
 # $\color{#aecc7c}{\textsf{ 𝄢.⋆♱ }}$
 
