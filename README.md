@@ -18,8 +18,7 @@
 </details>
 
 <details>
-<summary><code>dni <img src="./ea0ac1ef.gif"alt="cross" width="20"></code>code></summary>
-
+<summary><code>dni</code> </summary>
 </details>
 
 </sub>
