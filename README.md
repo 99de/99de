@@ -7,22 +7,16 @@
 
 <img src="./3cc54246.png" alt="clover" width="333" height= "333"></p>
 
-<sub>
+
 
 <details>
 <summary><code>aboutme</code> </summary>
-
-gvdgdgdgdgf
-
-
 </details>
 
 <details>
 <summary><code>dni</code> </summary>
-  utuytuyt
-</details>
 
-</sub>
+</details>
 
 <img src="./3cc54246.png" alt="clover" width="333" height= "333"></p>
 
