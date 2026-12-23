@@ -1,6 +1,6 @@
   <a href="https://github.com/kittinan/spotify-github-profile">    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31y62rluwopbpdn4lcjlyyxtunf4&cover_image=true&theme=spotify-embed&show_offline=false&background_color=e9b8fe&interchange=false&profanity=false&hide_remaster=false&mode=light&bar_color=fff3c4&bar_color_cover=false">    
   </a>
-made this specifically for ponytown
+$\color{#FFB6C1}{\textsf{Light Pink}}$
 
 <img src="./3cc54246.png" alt="clover" width="333" height= "333"></p>
 
