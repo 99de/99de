@@ -14,6 +14,17 @@
 </details>
 
 <details>
+<summary><code>kins</code> </summary>
+hal tafari (light sound trails) dni
+  
+  harold hutchins (captain underpants) dni
+  
+  cube (just shapes and beats) dni
+ 
+  jerkhead (black midi) dni
+</details>
+
+<details>
 <summary><code>dni</code> </summary>
 
 </details>
