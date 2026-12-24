@@ -12,14 +12,17 @@
 <details>
 <summary><code>aboutme</code> </summary>
   <sub>
+
+
 feel free to c+h unless if name says otherwise
   
-  system 
+system 
 
 ask before venting
 
 very paranoid and erratic iwc
 
+taken (bf doesnt play pt lol)
 </sub>
 </details>
 
