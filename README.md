@@ -11,22 +11,43 @@
 
 <details>
 <summary><code>aboutme</code> </summary>
+  <sub>
+feel free to c+h unless if name says otherwise
+  
+  system 
+
+ask before venting
+
+</sub>
 </details>
 
 <details>
 <summary><code>kins</code> </summary>
-hal tafari (light sound trails) dni
-  
-  harold hutchins (captain underpants) dni
-  
-  cube (just shapes and beats) dni
- 
-  jerkhead (black midi) dni
+
+<sub>
+
+hal tafari (light sound trails) 
+
+twigs (archangel:nemesis) 
+
+abed nadir (community) 
+</sub>
 </details>
 
 <details>
-<summary><code>dni</code> </summary>
+<summary><code>!!</code> </summary>
+  <sub>
+radqueer/xenosatanist, geometry dash fans, saori sato fans (unless if we were friends before)
+  pro c paraphile do not interact i dont like  you
 
+    -
+    
+   doubles will be ignored and/or blocked if needed
+
+   fully endogenic systems are ignored
+  
+
+  </sub>
 </details>
 
 <img src="./3cc54246.png" alt="clover" width="333" height= "333"></p>
