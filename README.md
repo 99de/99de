@@ -27,36 +27,10 @@ taken (bf doesnt play pt lol)
 </details>
 
 <details>
-<summary><code>kins</code> </summary>
-
-<sub>
-
-hal tafari (light sound trails) 
-
-twigs (archangel nemesis) 
-
-bard (wandersong)
-
-jerkhead (blackmidi)
-
-abed nadir (community) 
-
-feel free to ask for others; these are the main ones
-</sub>
-</details>
-
-<details>
 <summary><code>!!</code> </summary>
   <sub>
 radqueer/xenosatanist, geometry dash fans, saori sato fans (unless if we were friends before)
-  pro c paraphile do not interact i dont like  you
-
-  x
-    
-   doubles will be ignored and/or blocked if needed
-
-   fully endogenic systems are ignored
-  
+  pro c paraphile fully endogenic systems do not interact i do not like you
 
   </sub>
 </details>
