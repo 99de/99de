@@ -28,9 +28,13 @@ ask before venting
 
 hal tafari (light sound trails) 
 
-twigs (archangel:nemesis) 
+twigs (archangel nemesis) 
+
+bard (wandersong)
 
 abed nadir (community) 
+
+feel free to ask for others; these are the main ones
 </sub>
 </details>
 
